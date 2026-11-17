@@ -1,0 +1,35 @@
+{
+  "name": "mcp-hubspot-salesforce-partner-directory",
+  "displayName": "HubSpot and Salesforce Partner Directory",
+  "version": "1.0.0",
+  "description": "MCP server: HubSpot Solutions Partner and Salesforce AppExchange consultant directory search with tier, rating, website, and countries.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-hubspot-salesforce-partner-directory",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "hubspot",
+    "salesforce",
+    "appexchange",
+    "partner-directory",
+    "agency-leads",
+    "consultants",
+    "lead-generation"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hubspot",
+    "salesforce",
+    "appexchange",
+    "partner-directory",
+    "agency-leads",
+    "consultants",
+    "lead-generation"
+  ],
+  "mcpServers": ".mcp.json"
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-hubspot-salesforce-partner-directory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-hubspot-salesforce-partner-directory"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

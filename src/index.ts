@@ -214,7 +214,7 @@ server.registerTool(
       "Search the HubSpot Solutions Partner directory and the Salesforce AppExchange consultant directory by keyword. Returns one row per partner agency with tier, rating, review count, profile link, and, with details on, website, countries, office locations, regions, industries, services, and certifications; Salesforce rows add the published company email, phone, employees, and projects. HubSpot results can be filtered by partner tier and country.",
     annotations: {
       title: "Search HubSpot and Salesforce partner directories",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,

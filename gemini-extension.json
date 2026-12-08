@@ -1,0 +1,25 @@
+{
+  "name": "mcp-hubspot-salesforce-partner-directory",
+  "version": "1.0.4",
+  "description": "MCP server: HubSpot Solutions Partner and Salesforce AppExchange consultant directory search with tier, rating, website, and countries.",
+  "mcpServers": {
+    "mcp-hubspot-salesforce-partner-directory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-hubspot-salesforce-partner-directory"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

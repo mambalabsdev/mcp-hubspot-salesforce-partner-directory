@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs HubSpot and Salesforce Partner Directory actor on Apify. Find CRM partner agencies in the HubSpot and Salesforce directories.
 
+![HubSpot and Salesforce Partner Directory output sample](docs/screenshots/hubspot-salesforce-partner-directory.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)

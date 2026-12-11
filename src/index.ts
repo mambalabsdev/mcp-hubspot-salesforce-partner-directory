@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search HubSpot and Salesforce partner directories",
     description:
-      "Search the HubSpot Solutions Partner directory and the Salesforce AppExchange consultant directory by keyword. Returns one row per partner agency with tier, rating, review count, profile link, and, with details on, website, countries, office locations, regions, industries, services, and certifications; Salesforce rows add the published company email, phone, employees, and projects. HubSpot results can be filtered by partner tier and country.",
+      "Search the HubSpot Solutions Partner directory and the Salesforce AppExchange consultant directory by keyword. Returns one row per partner agency with tier, rating, review count, profile link, and, with details on, website, countries, office locations, regions, industries, services, and certifications; Salesforce rows add the published company email, phone, employees, and projects. Every row has the website domain; with check_websites on, it adds website_status and linkedin_company_url. HubSpot results can be filtered by partner tier and country.",
     annotations: {
       title: "Search HubSpot and Salesforce partner directories",
       readOnlyHint: false,
@@ -227,6 +227,7 @@ server.registerTool(
       include_details: z.boolean().optional().describe("true (default): read each profile for website, countries, regions, industries, services, certifications, and for Salesforce the published company email and phone; charged as a partner detail row. false: list fields only, charged as a partner row."),
       max_results_per_search: z.number().optional().describe("Partners returned per directory and keyword, 1 to 5000. Default 50."),
       dedupe: z.boolean().optional().describe("true (default): a partner already returned in this run is skipped and not charged."),
+      check_websites: z.boolean().optional().describe("false (default). true: open each partner's home page once to report website_status (live, redirected, dead, or refused) and the LinkedIn company page it links to. Adds one request per partner with a website. No extra charge."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

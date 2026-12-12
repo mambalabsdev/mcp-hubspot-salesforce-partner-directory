@@ -1,7 +1,7 @@
 {
   "name": "mamba-hubspot-salesforce-partner-directory",
   "displayName": "HubSpot and Salesforce Partner Directory",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server: HubSpot Solutions Partner and Salesforce AppExchange consultant directory search with tier, rating, website, and countries.",
   "author": {
     "name": "Mamba Labs",
@@ -39,7 +39,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-hubspot-salesforce-partner-directory@1.0.4"
+        "@mambalabsdev/mcp-hubspot-salesforce-partner-directory@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
